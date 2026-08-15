@@ -20,11 +20,15 @@ Firecrawl is used for:
 - Scraping full job descriptions and company pages (especially JS-heavy ones)
 - Fallback when normal fetch fails
 
+**Don’t have Firecrawl yet?**  
+Get started here (referral): [https://firecrawl.link/alberto-de-pablo](https://firecrawl.link/alberto-de-pablo)
+
 ---
 
 ## Workflow Diagram
 
-Careers Agent workflow.jpg 
+![Career Agent Workflow](Careers%20Agent%20workflow.jpg)
+
 ---
 
 ## How to use this template

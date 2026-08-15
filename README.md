@@ -24,10 +24,7 @@ Firecrawl is used for:
 
 ## Workflow Diagram
 
-![Career Agent Workflow](workflow.png)
-
-*(Upload the diagram image as `workflow.png` after cloning or via the GitHub UI)*
-
+Careers Agent workflow.jpg 
 ---
 
 ## How to use this template
